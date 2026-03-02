@@ -1,4 +1,4 @@
-# Web Development Project 1 - Community Board
+#Project 1 - Community Board
 
 Submitted by: **Zainab Akhtar**
 
